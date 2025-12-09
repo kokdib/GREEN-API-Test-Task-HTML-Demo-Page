@@ -1,2 +1,27 @@
-# GREEN-API-Test-Task-HTML-Demo-Page
-GREEN-API Test Task — HTML Demo Page
+# GREEN-API Test Task — HTML Demo Page
+
+Данный проект является выполнением тестового задания 
+“Специалист технической поддержки 2 линии”.
+
+На странице реализованы вызовы методов GREEN-API:
+
+- getSettings  
+- getStateInstance  
+- sendMessage  
+- sendFileByUrl  
+
+## 🚀 Как использовать
+
+1. Создать бесплатный аккаунт разработчика: https://green-api.com
+2. В личном кабинете создать instance.
+3. Подключить номер телефона через QR-код.
+4. Скопировать:
+   - idInstance  
+   - apiTokenInstance  
+5. Вставить значения в поля на странице.
+6. Нажать нужную кнопку и увидеть результат справа.
+
+## 🛠 Запуск локально
+
+Просто открыть файл:
+
